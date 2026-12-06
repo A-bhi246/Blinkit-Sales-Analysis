@@ -23,8 +23,6 @@ This project focuses on analyzing Blinkit's sales data using Power BI to generat
 - Data Visualization
 - Data Analytics
 
-## Dashboard Preview
-![Blinkit Dashboard](Blinkit_Dashboard.png)
 
 ## Project Objective
 To analyze sales performance and understand business trends through interactive data visualization.
